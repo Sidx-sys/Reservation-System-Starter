@@ -1,71 +1,105 @@
-# Reservation Service
+# ✈️ Reservation Service
 
-This repository contains a simple application that provides a ticket reservation service for flights and helicopters, It could be extended if you would want to.
+This repository contains a simple application that provides a ticket reservation service for flights and helicopters. The project can be extended further to support additional features and improvements.
 
-It contains:
-  * Entities for various types of air-travel e.g., 
-    descriptions of planes (``flight.reservation.plane.*``), 
-    airports (``flight.reservation.Airport``), and 
-    flights and schedule (``flight.reservation.flight.*``)
-  * Customer (``flight.reservation.Customer``) and passenger (``flight.reservation.Passenger``) entities
-  * Classes for 
-    the reservation (``flight.reservation.order.*``)
-    and payment (``flight.reservation.payment.*``)
-    of tickets
-    
-The functionality currently includes:
-  * Creating flights from one airport to another with a certain aircraft 
-  * Scheduling flights for a specific date and time.
-  * Booking a reservation for a customer on a specific scheduled flight 
-  * Processing the payment (by credit card or PayPal) and closing/finalizing the order.
+---
 
-There is no interface for the service yet. Instead, test were written for:
-  * Scheduling flights (on unit level)
-  * Booking scenarios (on acceptance level)
+## 📦 Project Structure
 
-### Background story
+The project includes the following components:
 
-This prototype version of a reservation service has all functionality it needs right now. 
-However, the quality of the code is not very good, and it gets hard to maintain and extend. 
+### Domain Entities
+- Plane descriptions (flight.reservation.plane.*)
+- Airports (flight.reservation.Airport)
+- Flights and schedules (flight.reservation.flight.*)
+- Customers (flight.reservation.Customer)
+- Passengers (flight.reservation.Passenger)
 
+### Core Services
+- Reservation handling (flight.reservation.order.*)
+- Payment processing (flight.reservation.payment.*)
 
-## Task - refactoring
+---
 
-The task is to Find flaws and refactor the code using **design patterns**.
-You can add, change, move classes, interfaces, and methods to enhance maintainability and extendability.
-Make sure to mention how the refactoring helped using *code snippets*.
+## 🚀 Current Functionality
 
-**This part onwards is not important for the class activity, but would be important later, since the activity would be extended as Assignment 2**
+The system currently supports:
 
-### Procedure
+- Creating flights between airports with a specific aircraft  
+- Scheduling flights for a given date and time  
+- Booking reservations for customers on scheduled flights  
+- Processing payments (Credit Card or PayPal)  
+- Finalizing and closing reservations  
 
-1. Create a fork of this repository.
-2. Refactor/extend the code.
-  * Javadoc and extensive error handling can be disregarded for the purpose of this exercise.
-  * Adjust the test code so that all tests succeed after refactoring (*Optional, but do ensure refactoring does not break build*).
-3. Explain the refactoring done, along with respective design pattern followed in a report.
+There is currently no user interface for the service.
 
-## How to build and run
+Instead, tests have been written for:
 
-### Required technologies
-To run the application, the following should be installed:
-* [git](https://git-scm.com/downloads)
-* JDK (e.g., [AdoptOpenJDK](https://adoptopenjdk.net/))
-* [Apache Maven](https://maven.apache.org/install.html)
+- Flight scheduling (unit level)
+- Booking scenarios (acceptance level)
 
-### Run from source
+---
 
-In the command line run the following: 
+## 📖 Background
 
-```
-git clone https://github.com/Sidx-sys/Reservation-System-Starter.git
-# or use SSH link if SSH is configured 
-cd Reservation-System-Starter
-```
+This prototype version of the reservation service provides the required functionality. However, the code quality needs improvement, and the current structure makes it difficult to maintain and extend.
 
-This project has no interface yet.
-You can run the tests to see if the application can be executed and still behaves as intended.
+---
 
-In the command line, run the following:
+## 🛠 Task – Refactoring
 
-``./mvnw clean install``
+The goal of this exercise is to:
+
+- Identify design flaws in the current implementation  
+- Refactor the code using appropriate design patterns  
+- Improve maintainability and extensibility  
+
+You may:
+- Add, modify, or move classes and interfaces  
+- Introduce design patterns where appropriate  
+- Improve the structure of the application  
+
+After refactoring:
+- Ensure that the build is not broken  
+- Update tests if necessary  
+- Provide a report explaining the refactoring and the design patterns used  
+
+Javadoc and extensive error handling can be disregarded for this exercise.
+
+---
+
+## 🔄 Procedure
+
+1. Create a fork of this repository.  
+2. Refactor or extend the codebase.  
+3. Ensure all tests pass after refactoring (optional but recommended).  
+4. Document the changes and design patterns applied in a report.
+
+---
+
+## ⚙️ How to Build and Run
+
+### Required Technologies
+
+- Git  
+- JDK (e.g., AdoptOpenJDK)  
+- Apache Maven  
+
+---
+
+### Run from Source
+
+Clone the repository:
+
+git clone https://github.com/Sidx-sys/Reservation-System-Starter.git  
+cd Reservation-System-Starter  
+
+Since the project does not include a user interface, you can run the test suite to verify functionality:
+
+./mvnw clean install  
+
+---
+
+## ✅ Build Verification
+
+The project builds successfully using Maven, and the existing tests validate the current functionality.
